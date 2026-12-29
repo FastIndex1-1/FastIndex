@@ -4,7 +4,7 @@ A clean, zero-dependency PHP 8.1+ WordPress plugin suite for **Google Indexing A
 
 ## Lite vs. Pro Comparison
 
-| Feature | FastIndex Lite (Free) | FastIndex Pro (\$29) |
+| Feature | FastIndex Lite (Free) | FastIndex Pro (\$19) |
 |---|:---:|:---:|
 | Zero-dependency PHP 8.1+ OAuth 2.0 JWT | Yes | Yes |
 | Protected AES-256-GCM encrypted credentials (`0600`, Apache + Nginx safe) | Yes | Yes |
