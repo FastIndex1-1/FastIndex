@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 40 40" width="40" height="40" fill="none" role="img" aria-label="QuickIndex logo">
+  <rect width="40" height="40" rx="10" fill="#0f172a"/>
+  <rect x="0.75" y="0.75" width="38.5" height="38.5" rx="9.25" stroke="#14b8a6" stroke-opacity="0.35" stroke-width="1.5"/>
+  <circle cx="19" cy="21" r="10.5" stroke="#38bdf8" stroke-opacity="0.32" stroke-width="2"/>
+  <circle cx="19" cy="21" r="5.5" stroke="#14b8a6" stroke-width="2.2"/>
+  <path d="M19 21L29 11M29 11H22.5M29 11V17.5" stroke="#f8fafc" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="19" cy="21" r="2" fill="#2dd4bf"/>
+</svg>
